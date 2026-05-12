@@ -1,0 +1,8 @@
+## Interface: 11507
+## Title: RepArchiver
+## Notes: Auto-watches the faction you're gaining rep with; archives Exalted factions when the reputation pane opens.
+## Author: dizzi90
+## Version: 1.0.0
+## AllowLoadGameType: classic
+
+RepArchiver.lua
