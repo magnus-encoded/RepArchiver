@@ -1,2 +1,6 @@
 .claude/
 .mcp.json
+
+# Packaged releases
+*.zip
+RepArchiver/

@@ -1,0 +1,8 @@
+package-as: RepArchiver
+
+ignore:
+  - .github
+  - .gitignore
+  - "*.zip"
+  - .claude
+  - README.md
